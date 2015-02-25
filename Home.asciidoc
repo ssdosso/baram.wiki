@@ -1,6 +1,6 @@
 ##Config
 
-
+[[Link Text|WikiLink]]
  server/conf/default.json
      "service" :  {
          "default":true,
