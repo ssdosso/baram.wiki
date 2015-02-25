@@ -1,3 +1,5 @@
+
+
 var Application = require('../../server/lib/Application');
 
 var App = Application.extend({
