@@ -1,0 +1,35 @@
+--application
+  --routers
+    -- your file.js
+
+
+var Router = require('../../server/lib/Router');
+
+
+var ViewRouter = Router.extend(
+    {
+        start : function() {
+            var controller = Baram.getInstance().getController('main');
+            var self = this;
+
+            this.get('/exchangeData',function(req,res){
+            
+            });
+
+            this.get('/articleCacheUpdate',function(req,res) {
+                var cacheontroller = Baram.getInstance().getController('cache');
+                cacheontroller.articleCacheUpdate(req,function(){
+                    self.end(req,res,{error:false},'json');
+                });
+            });
+            this.post('/updateData',function(req,res){
+
+
+              
+            });
+
+
+
+
+        }
+    })
