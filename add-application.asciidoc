@@ -1,0 +1,16 @@
+var Application = require('../../server/lib/Application');
+
+var App = Application.extend({
+    className : function() {},
+
+    create : function() {},
+    });
+exports.app  =App;
+exports.className  = 'article';
+
+
+ this.get('/subject/:id',function(req,res){
+        var articleController = Baram.getInstance().getController('article');
+
+
+ });
