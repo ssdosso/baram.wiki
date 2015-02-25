@@ -1,1 +1,2 @@
 [[add-application]]
+[[add router]]
