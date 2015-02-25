@@ -1,0 +1,22 @@
+Config
+
+
+ server/conf/default.json
+     "service" :  {
+         "default":true,
+         "port" : 8085,
+         "namespace" : "default",
+         "transport" : false,                  //소켓 서버 사용여부
+         "transportOptions": {},
+         "redis":{"host":"localhost","port":6379}   //redis 서버 사용여부 , 소켓과 관련 해서 동작.
+        },
+      "single": false,   //클러스터 가동 혹은 single 쓰레드로 기동
+
+    "db" : {
+        "driver":"mysql",    //현재는 mysql 만 가능, 
+        "hostname":"ㅁ",
+        "username" :"ㅁ",
+        "database" :"ㅁ",
+        "password":"ㅁ",
+        "pool": true
+    },
