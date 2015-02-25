@@ -1,4 +1,7 @@
 
+--application
+   -- controllers
+       --userController.js  //사용자 임의의 파일 
 
 var Application = require('../../server/lib/Application');
 
